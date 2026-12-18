@@ -1,0 +1,10 @@
+import fs from 'fs';
+import {feature} from 'topojson-client';
+import {geoNaturalEarth1, geoPath} from 'd3-geo';
+const topo = JSON.parse(fs.readFileSync('node_modules/world-atlas/countries-50m.json'));
+const fc = feature(topo, topo.objects.countries);
+const proj = geoNaturalEarth1().fitExtent([[40,60],[1880,980]], {type:'FeatureCollection', features: fc.features.filter(f=>f.properties.name!=='Antarctica')});
+const path = geoPath(proj);
+const out = fc.features.filter(f=>f.properties.name!=='Antarctica').map(f=>({name:f.properties.name, d: path(f)})).filter(x=>x.d);
+fs.writeFileSync('map_raw.json', JSON.stringify(out));
+console.log(out.length, out.slice(0,5).map(x=>x.name).join('|'));

@@ -1,0 +1,189 @@
+{
+ "sr": 24000,
+ "total": 50.536,
+ "shots": [
+  {
+   "texts": [
+    "Seoul, today.",
+    "Cribs sit empty.",
+    "Shops close.",
+    "Classrooms go quiet."
+   ],
+   "id": "k",
+   "start": 0,
+   "dur": 6.367,
+   "voice_start": 0.25,
+   "voice_dur": 5.767,
+   "marks": {
+    "m0": 0.25,
+    "d0": 1.152,
+    "crib": 1.582,
+    "m1": 1.582,
+    "d1": 1.344,
+    "shop": 3.106,
+    "m2": 3.106,
+    "d2": 1.109,
+    "class": 4.395,
+    "m3": 4.395,
+    "d3": 1.621
+   }
+  },
+  {
+   "texts": [
+    "One family. One dinner table.",
+    "Sixty-four years apart.",
+    "Where did the children go?"
+   ],
+   "id": "o",
+   "start": 6.367,
+   "dur": 6.789,
+   "voice_start": 6.617,
+   "voice_dur": 6.189,
+   "marks": {
+    "m0": 0.25,
+    "d0": 2.197,
+    "yrs": 2.697,
+    "m1": 2.697,
+    "d1": 1.749,
+    "q": 4.797,
+    "m2": 4.797,
+    "d2": 1.643
+   }
+  },
+  {
+   "texts": [
+    "Seoul, nineteen sixty.",
+    "The average woman has six children.",
+    "So dinner is loud."
+   ],
+   "id": "c1",
+   "start": 13.156,
+   "dur": 6.2,
+   "voice_start": 13.406,
+   "voice_dur": 5.591,
+   "marks": {
+    "m0": 0.25,
+    "d0": 1.643,
+    "n6": 2.093,
+    "m1": 2.093,
+    "d1": 2.069,
+    "loud": 4.412,
+    "m2": 4.412,
+    "d2": 1.429,
+    "w_six": 3.164
+   }
+  },
+  {
+   "texts": [
+    "By nineteen eighty-three, the average is two.",
+    "Dinner is cozy."
+   ],
+   "id": "c2",
+   "start": 19.356,
+   "dur": 4.6,
+   "voice_start": 19.606,
+   "voice_dur": 3.962,
+   "marks": {
+    "n2": 0.25,
+    "m0": 0.25,
+    "d0": 2.475,
+    "cozy": 2.975,
+    "m1": 2.975,
+    "d1": 1.237,
+    "w_two": 2.194
+   }
+  },
+  {
+   "texts": [
+    "Today, the average is less than one.",
+    "Dinner is quiet.",
+    "Eight times fewer children."
+   ],
+   "id": "c3",
+   "start": 23.956,
+   "dur": 7.2,
+   "voice_start": 24.206,
+   "voice_dur": 5.827,
+   "marks": {
+    "n1": 0.25,
+    "m0": 0.25,
+    "d0": 2.112,
+    "quiet": 2.662,
+    "m1": 2.662,
+    "d1": 1.28,
+    "x8": 4.242,
+    "m2": 4.242,
+    "d2": 1.835,
+    "w_one": 1.934,
+    "w_eight": 4.344
+   }
+  },
+  {
+   "texts": [
+    "Here is that fall.",
+    "Six. Two. Less than one.",
+    "In just sixty-four years."
+   ],
+   "id": "c4",
+   "start": 31.156,
+   "dur": 6.4,
+   "voice_start": 31.406,
+   "voice_dur": 5.485,
+   "marks": {
+    "m0": 0.25,
+    "d0": 1.365,
+    "nums": 1.815,
+    "m1": 1.815,
+    "d1": 1.877,
+    "yrs": 3.943,
+    "m2": 3.943,
+    "d2": 1.792,
+    "w_six": 1.844,
+    "w_two": 2.194,
+    "w_one": 3.154,
+    "w_sixty": 4.344
+   }
+  },
+  {
+   "texts": [
+    "Meanwhile, in Nigeria, it is still more than four.",
+    "Same planet. Same year."
+   ],
+   "id": "c5",
+   "start": 37.556,
+   "dur": 6.0,
+   "voice_start": 37.806,
+   "voice_dur": 5.335,
+   "marks": {
+    "ng": 0.25,
+    "m0": 0.25,
+    "d0": 3.371,
+    "same": 3.921,
+    "m1": 3.921,
+    "d1": 1.664,
+    "w_four": 3.034
+   }
+  },
+  {
+   "texts": [
+    "Korea is one of eighty-one countries already below the line.",
+    "Who else is falling, and how fast?"
+   ],
+   "id": "c6",
+   "start": 43.556,
+   "dur": 6.98,
+   "voice_start": 43.806,
+   "voice_dur": 6.38,
+   "marks": {
+    "e81": 0.25,
+    "m0": 0.25,
+    "d0": 3.925,
+    "q": 4.475,
+    "m1": 4.475,
+    "d1": 2.155,
+    "w_one81": 1.9,
+    "w_eighty": 1.33
+   }
+  }
+ ]
+}
