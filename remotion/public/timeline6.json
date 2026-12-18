@@ -1,0 +1,186 @@
+{
+ "sr": 24000,
+ "total": 49.874,
+ "shots": [
+  {
+   "texts": [
+    "Here is the race to the line.",
+    "The year is nineteen sixty."
+   ],
+   "id": "a",
+   "start": 0,
+   "dur": 5.0,
+   "voice_start": 0.25,
+   "voice_dur": 4.047,
+   "marks": {
+    "m0": 0.25,
+    "d0": 1.877,
+    "yr": 2.377,
+    "m1": 2.377,
+    "d1": 1.92
+   }
+  },
+  {
+   "texts": [
+    "Five countries start far behind.",
+    "Nigeria, at six point four.",
+    "South Korea, at six.",
+    "India, at five point nine."
+   ],
+   "id": "b",
+   "start": 5.0,
+   "dur": 9.392,
+   "voice_start": 5.25,
+   "voice_dur": 8.792,
+   "marks": {
+    "m0": 0.25,
+    "d0": 2.368,
+    "ng": 2.818,
+    "m1": 2.818,
+    "d1": 2.24,
+    "kr": 5.258,
+    "m2": 5.258,
+    "d2": 1.579,
+    "in": 7.037,
+    "m3": 7.037,
+    "d3": 2.005
+   }
+  },
+  {
+   "texts": [
+    "Six rich countries start closer."
+   ],
+   "id": "c",
+   "start": 14.392,
+   "dur": 4.0,
+   "voice_start": 14.642,
+   "voice_dur": 2.219,
+   "marks": {
+    "six0": 0.25,
+    "m0": 0.25,
+    "d0": 2.219
+   }
+  },
+  {
+   "texts": [
+    "Now the clock runs."
+   ],
+   "id": "d",
+   "start": 18.392,
+   "dur": 2.6,
+   "voice_start": 18.642,
+   "voice_dur": 1.515,
+   "marks": {
+    "go": 0.25,
+    "m0": 0.25,
+    "d0": 1.515
+   }
+  },
+  {
+   "texts": [
+    "Germany crosses first, in nineteen seventy.",
+    "Canada,",
+    "the U.K.,",
+    "Japan,",
+    "France,",
+    "and Italy,",
+    "follow, one by one."
+   ],
+   "id": "e",
+   "start": 20.992,
+   "dur": 11.0,
+   "voice_start": 21.242,
+   "voice_dur": 10.202,
+   "marks": {
+    "de": 0.25,
+    "m0": 0.25,
+    "d0": 2.923,
+    "ca": 3.473,
+    "m1": 3.473,
+    "d1": 0.853,
+    "uk": 4.476,
+    "m2": 4.476,
+    "d2": 1.131,
+    "jp": 5.757,
+    "m3": 5.757,
+    "d3": 0.896,
+    "fr": 6.803,
+    "m4": 6.803,
+    "d4": 0.789,
+    "it": 7.742,
+    "m5": 7.742,
+    "d5": 1.024,
+    "m6": 8.916,
+    "d6": 1.536
+   }
+  },
+  {
+   "texts": [
+    "By nineteen seventy-six, six countries are under the line."
+   ],
+   "id": "f",
+   "start": 31.992,
+   "dur": 5.0,
+   "voice_start": 32.242,
+   "voice_dur": 3.819,
+   "marks": {
+    "six": 0.25,
+    "m0": 0.25,
+    "d0": 3.819
+   }
+  },
+  {
+   "texts": [
+    "Look back at the rest.",
+    "Nigeria,",
+    "India,",
+    "Brazil,",
+    "South Korea,",
+    "China.",
+    "All still above it."
+   ],
+   "id": "g",
+   "start": 36.992,
+   "dur": 9.282,
+   "voice_start": 37.242,
+   "voice_dur": 8.682,
+   "marks": {
+    "m0": 0.25,
+    "d0": 1.365,
+    "ng2": 1.915,
+    "m1": 1.915,
+    "d1": 1.088,
+    "in2": 3.123,
+    "m2": 3.123,
+    "d2": 0.853,
+    "br2": 4.097,
+    "m3": 4.097,
+    "d3": 0.853,
+    "kr2": 5.07,
+    "m4": 5.07,
+    "d4": 1.152,
+    "cn2": 6.342,
+    "m5": 6.342,
+    "d5": 0.811,
+    "above": 7.503,
+    "m6": 7.503,
+    "d6": 1.429
+   }
+  },
+  {
+   "texts": [
+    "Who crosses next?"
+   ],
+   "id": "h",
+   "start": 46.274,
+   "dur": 3.6,
+   "voice_start": 46.524,
+   "voice_dur": 1.344,
+   "marks": {
+    "q": 0.25,
+    "m0": 0.25,
+    "d0": 1.344
+   }
+  }
+ ]
+}
